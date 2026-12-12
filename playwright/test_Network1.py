@@ -4,7 +4,9 @@ from utils.apiBase import APIUtils
 
 fakePayloadOrderResponse = {"data": [], "message": "No Orders"} #this response comes when there is no order
                                          #Delete all order and click on order page this response 'll come
-
+#Here we are mocking or changing the response which came from server, and before going to browser
+#we change the response and fullfill the response in our own way and send it to browser
+#Browser read it and render it then
 #Here te test case is when there is no order,
 # whether u r getting the No order message or not on clicking order link on top when there are no orders
 #-> api call from browser-> api call contact server return back response to browser-> browser use response to generate html
