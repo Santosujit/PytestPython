@@ -1,0 +1,25 @@
+Drive Test Data from Excel/XML/JSon. JSon is very popular
+AS Developers do the API Calls through JSon only, they can directly give the JSon to you
+JSon is independent of programming language, Your App may have developed in Java
+But You are writing the automation code using JSon from Developers
+JSON doesn't support comments
+JSON we have to convert it to Pyhton friendly List or Dictionary 1st
+JSON can have anothet JSON inside it as we have mentioned, Nested JSON
+Every Python function needs a fixture, 1st it 'll execute the fixture then go down to other execution
+
+The below is a List of dictionary
+{
+  "user_credentials" : [
+    {
+    "userEmail" : "rahulshetty@gmail.com",
+    "userPassword"  : "Iamking@000"
+
+  },
+    {
+    "userEmail" : "anshika@gmail.com",
+    "userPassword"  : "Iamking@000"
+
+  }
+  ]
+
+}
