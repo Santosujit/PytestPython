@@ -21,5 +21,50 @@ The below is a List of dictionary
 
   }
   ]
-
 }
+If u give only pytest command, then all the test cases present in that Directory will be run.
+
+@pytest.mark.smoke meaning that test case is smoke test
+To run this smoke test from terminal pytest -m smoke
+
+we can't only run from tagging like smoke or regression but we can run based on test case name too
+suppose u have to run all web and api integration then pytest -k web_api
+(it'll search all test cases where web_api keyword is written)
+
+To run tests in parallel mode or distributed mode, u v to install a Plug-in by
+Running this command --> pip install pytest-xdist to install the plug-in
+
+then type pytest -n 3 meaning all test cases will be collected, 3 workers or threads
+will work siulataneously to execute all the test cases
+n value u select based on your CPU, RM
+
+To generate html report after test cases execution, you need a diff Plug-in,
+Run pip install pytest-html to install that Plug-in
+pytest -n 3 --html=report.html ---> Run this command to run test cases and generate html report
+report 'll be created on that level which u r in in the name of report.html
+Right Click on the Report--->Copy Path/Reference--->Absolute Path
+
+if u want screen shot and log trace, then below options Playwright provides
+Available options to record a trace:
+
+'on-first-retry' - Record a trace only when retrying a test for the first time.
+'on-all-retries' - Record traces for all test retries.
+'off' - Do not record a trace.
+'on' - Record a trace for each test. (not recommended as it's performance heavy)
+'retain-on-failure' - Record a trace for each test, but remove it from successful test runs.
+You can also use trace: 'retain-on-failure' if you do not enable retries but still want traces for failed tests.
+
+#pytest --browser_name chrome -m smoke -n 3 --tracing on --html=report.html
+pytest --browser_name chrome -n 3 --tracing on --html=report.html
+
+In your level in Pycharm, there will be a test-results folder, then subfolder for each test case, and Zip file
+Go to https://trace.playwright.dev/, nd upload the Zip file
+U 'll get all the traces, Network Logs, everything
+
+
+'
+
+
+
+
+

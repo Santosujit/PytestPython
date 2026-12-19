@@ -1,6 +1,5 @@
-
 import json
-# pytest --browser_name chrome -m smoke -n 3 --tracing on --html=report.html
+#pytest --browser_name chrome -m smoke -n 3 --tracing on --html=report.html
 
 import pytest
 from playwright.sync_api import Playwright, expect
@@ -9,7 +8,7 @@ from pageObjects.login import LoginPage  #from login class we r importing LoginP
 from pageObjects.dashboard import DashboardPage
 from utils.apiBaseFramework import APIUtils
 # Json file -> create a util to convert the JSON to Python's List or Dictionary->then access into test.
-with open('playwright/data/credentials.json', encoding='utf-8') as f:     #In this Line we r we r opening the JSON
+with open('data/credentials.json', encoding='utf-8') as f:     #In this Line we r we r opening the JSON
                                              #storing in f reference variable, then passing f to load() method
                              #which converts JSON to Python object and store the python as object in test_data
 
@@ -19,7 +18,15 @@ with open('playwright/data/credentials.json', encoding='utf-8') as f:     #In th
                                               #user_credentials is the key, value is List
 
 
-@pytest.mark.smoke
+@pytest.mark.smoke  #this will be a smike test, u run when u get a new build
+                    #run from terminal pytest -m smoke
+@pytest.mark.smoke meaning that test case is smoke test
+To run this smoke test from terminal pytest -m smoke
+
+#we can't only run from tagging like smoke or regression but we can run based on test case name too
+#suppose u have to run all web and api integration then pytest -k web_api
+#(it'll search all test cases where web_api keyword is written)
+
 @pytest.mark.parametrize('user_credentials', user_credentials_list)
             #@pytest.mark.parametrize giving heads up that,  I am going to parameterize it
             #In this test user_credentials_list it'll pick zeroth index item from this list 1st, n run it
@@ -29,6 +36,10 @@ with open('playwright/data/credentials.json', encoding='utf-8') as f:     #In th
 def test_e2e_web_api(playwright: Playwright, browserInstance, user_credentials):
                       #user_credentials is a fixture above, it shud return user_credentials List, we'll mk sure that
                       #This user_credentials fixture returns UserEmail and Password in each iteration
+        #As shown above Playwright is the default fixture,user-credentials fixture will bring username, password list
+        #browserInstance fxture, will return a page which will be used everywhere
+        #browserInstance fixture launches the browser in chrome or firefox whatever passed from command prompt
+
     userName = user_credentials["userEmail"] #user_credentials is a dictionary, so user_credentials[key]
     password = user_credentials["userPassword"]
 
