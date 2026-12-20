@@ -14,7 +14,7 @@ from utils.apiBaseFramework import APIUtils
 #Click on View on the Otrder Page, ande verify the order success message using UI
 #So Its a UI+API Hybrid Framework.
 
-with open('playwright/data/credentials.json', encoding='utf-8') as f:     #In this Line we r we r opening the JSON
+with open('data/credentials.json', encoding='utf-8') as f:     #In this Line we r we r opening the JSON
                                              #storing in f reference variable, then passing f to load() method
                              #which converts JSON to Python object and store the python as object in test_data
 

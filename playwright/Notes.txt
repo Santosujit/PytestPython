@@ -68,8 +68,16 @@ In your level in Pycharm, there will be a test-results folder, then subfolder fo
 Go to https://trace.playwright.dev/, nd upload the Zip file
 U 'll get all the traces, Network Logs, everything
 
+Before installing Jenkins, check compatibility with Java version, then delete previous .jenkins folder inside
+Then Install new Jenkins
 
-'
+Give GitHub URL in JenKin Job Configuration, It will run test cases from GitHub
+Even It can run test cases from your Local
+You can parameterize in Jenkins like chrome, Firefox, Smoke, regression, UAT etc
+In Jenkins in Workspace u can see all the reports etc
+Console while job is running you can see Live
+You can schedule jenkins job daily morninh at 4 Am or on every tuesday at 4 Am
+
 
 
 
