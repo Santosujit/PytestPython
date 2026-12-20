@@ -1,3 +1,10 @@
+Automation Scenario-->
+
+Log into Rahulshettyacademy/client website, Log in using UI, Create an Order using API,
+Catch the Order ID at the run time using API, then go to Order by UI, Verify the Order ID by UI
+Click on View on the Otrder Page, ande verify the order success message using UI
+So Its a UI+API Hybrid Framework.
+
 Drive Test Data from Excel/XML/JSon. JSon is very popular
 AS Developers do the API Calls through JSon only, they can directly give the JSon to you
 JSon is independent of programming language, Your App may have developed in Java

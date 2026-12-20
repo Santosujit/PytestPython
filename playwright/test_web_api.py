@@ -2,6 +2,11 @@ from playwright.sync_api import Playwright, expect
 
 from utils.apiBase import APIUtils
 
+#Automation Scenario-->
+#Log into Rahulshettyacademy/client website, Log in using UI, Create an Order using API,
+#Catch the Order ID at the run time using API, then go to Order by UI, Verify the Order ID by UI
+#Click on View on the Otrder Page, ande verify the order success message using UI
+#So Its a UI+API Hybrid Framework.
 
 def test_e2e_web_api(playwright: Playwright):
     browser = playwright.chromium.launch(headless=False)

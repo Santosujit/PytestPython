@@ -8,7 +8,13 @@ from pageObjects.login import LoginPage  #from login class we r importing LoginP
 from pageObjects.dashboard import DashboardPage
 from utils.apiBaseFramework import APIUtils
 # Json file -> create a util to convert the JSON to Python's List or Dictionary->then access into test.
-with open('data/credentials.json', encoding='utf-8') as f:     #In this Line we r we r opening the JSON
+#Automation Scenario-->
+#Log into Rahulshettyacademy/client website, Log in using UI, Create an Order using API,
+#Catch the Order ID at the run time using API, then go to Order by UI, Verify the Order ID by UI
+#Click on View on the Otrder Page, ande verify the order success message using UI
+#So Its a UI+API Hybrid Framework.
+
+with open('playwright/data/credentials.json', encoding='utf-8') as f:     #In this Line we r we r opening the JSON
                                              #storing in f reference variable, then passing f to load() method
                              #which converts JSON to Python object and store the python as object in test_data
 
@@ -20,8 +26,8 @@ with open('data/credentials.json', encoding='utf-8') as f:     #In this Line we 
 
 @pytest.mark.smoke  #this will be a smike test, u run when u get a new build
                     #run from terminal pytest -m smoke
-@pytest.mark.smoke meaning that test case is smoke test
-To run this smoke test from terminal pytest -m smoke
+@pytest.mark.smoke #meaning that test case is smoke test
+#To run this smoke test from terminal pytest -m smoke
 
 #we can't only run from tagging like smoke or regression but we can run based on test case name too
 #suppose u have to run all web and api integration then pytest -k web_api
