@@ -76,7 +76,19 @@ Even It can run test cases from your Local
 You can parameterize in Jenkins like chrome, Firefox, Smoke, regression, UAT etc
 In Jenkins in Workspace u can see all the reports etc
 Console while job is running you can see Live
-You can schedule jenkins job daily morninh at 4 Am or on every tuesday at 4 Am
+You can schedule jenkins job daily morninh at 4 Am or on every tuesday at 4 AM
+
+Calude Code Plug-in is available in JetBrains (PyCharm, IntelliJ) and VSCode from Microsoft)
+
+you can use Claude Code inside IDE or PyCharm or Terminal, For Terminal You have to install Calude Code on Terminal
+Claude Code can tread code base, your framework, However It can not do browser automation for you
+For browse automation, Claude Code has to work Playwright-mcp
+Install Playwright-mcp too, then write commands in plain english, like go to this URL, Log in using usrid and pwd
+then wait , see iPhone is is visible or not
+It'll first go through the manual steps manually log in and complete the flow, extract the locators and
+Develope a Playwright test, we have to give commands like that
+
+
 
 
 
